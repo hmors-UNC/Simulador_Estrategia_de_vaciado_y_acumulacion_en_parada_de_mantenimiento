@@ -1,0 +1,1 @@
+# Simulador_Estrategia_de_vaciado_y_acumulacion_en_parada_de_mantenimiento
